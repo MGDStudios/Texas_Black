@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Texas Black - Smokehouse</title>
+    <link rel="stylesheet" href="FTP.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Protest+Guerrilla&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,1,0" />
+</head>
+<body>
+
+    <div class="fixed-header-container">
+        <header class="header-section">
+            <button class="back-btn" id="goBackBtn">
+                <span class="material-symbols-outlined">arrow_back</span>
+            </button>
+            <div class="branding">
+                <img src="Texas Black.svg" alt="Texas Black Logo" class="header-logo" id="txBtn">
+                <h1 class="brand-title">TEXAS BLACK</h1>
+            </div>
+        </header>
+
+        <nav class="category-nav">
+            <button class="nav-icon-btn" data-link="SS.html">
+                <img src="SS.svg" alt="Shareables">
+            </button>
+            <button class="nav-icon-btn active" data-link="FTP.html">
+                <img src="FTP.svg" alt="Smokehouse">
+            </button>
+            <button class="nav-icon-btn" data-link="TMI.html">
+                <img src="TMI.svg" alt="Mains">
+            </button>
+            <button class="nav-icon-btn" data-link="TF.html">
+                <img src="TF.svg" alt="Sides">
+            </button>
+            <button class="nav-icon-btn" data-link="ST.html">
+                <img src="ST.svg" alt="Desserts">
+            </button>
+        </nav>
+    </div>
+
+    <main class="menu-list-container">
+        
+        <article class="menu-item">
+            <div class="item-header">
+                <h3 class="item-title">The "Yardie" Brisket</h3>
+                <span class="item-price">$5,200</span>
+            </div>
+            <p class="item-desc">Central Texas prime brisket rubbed with a coarse blend of black pepper, sea salt, toasted allspice, and dried thyme.</p>
+            <img src="yardie brisket.png" alt="Brisket" class="item-image">
+        </article>
+
+        <article class="menu-item">
+            <div class="item-header">
+                <h3 class="item-title">Rum-Glazed St. Louis Ribs</h3>
+                <span class="item-price">$4,500</span>
+            </div>
+            <p class="item-desc">Pork spare ribs slathered in a sticky, dark rum and molasses BBQ sauce.</p>
+            <img src="rum glazed ribs.png" alt="Ribs" class="item-image">
+        </article>
+
+        <article class="menu-item">
+            <div class="item-header">
+                <h3 class="item-title">Smoked Jerk Chicken</h3>
+                <span class="item-price">$3,200</span>
+            </div>
+            <p class="item-desc">Half-bird marinated for 24 hours in wet jerk paste, then slow-smoked rather than grilled, resulting in tender meat with a crispy, spicy bark.</p>
+            <img src="smoke jerk chicken.png" alt="Jerk Chicken" class="item-image">
+        </article>
+
+        <article class="menu-item">
+            <div class="item-header">
+                <h3 class="item-title">Spicy Sausage Links</h3>
+                <span class="item-price">$2,800</span>
+            </div>
+            <p class="item-desc">House-made beef and pork sausage infused with scotch bonnet peppers and garlic.</p>
+            <img src="spicy sausage links.png" alt="Sausage Links" class="item-image">
+        </article>
+
+    </main>
+
+    <script src="FTP.js"></script>
+</body>
+</html>

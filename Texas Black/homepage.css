@@ -1,0 +1,78 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #c41c10; 
+    font-family: "Protest Guerrilla", sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    width: 90%;
+    max-width: 400px; 
+    text-align: center;
+    padding: 20px 0;
+}
+
+
+.header-section {
+    margin-bottom: 60px; 
+}
+
+.header-logo {
+    width: 100px;
+    height: auto;
+}
+
+.brand-title {
+    color: white;
+    font-size: 2rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+
+.menu-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 30px; 
+    width: 100%;
+}
+
+.menu-btn {
+    background-color: white;
+    border: none;
+    border-radius: 100px; 
+    padding: 15px 30px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start; 
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    transition: transform 0.1s ease-in-out;
+}
+
+
+.menu-btn:active {
+    transform: scale(0.98);
+}
+
+.btn-icon {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+    margin-right: 25px; 
+}
+
+.btn-text {
+    font-size: 2rem;
+    color: black;
+    font-family: "Protest Guerrilla", sans-serif;
+}

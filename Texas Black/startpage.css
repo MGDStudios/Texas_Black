@@ -1,0 +1,94 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: radial-gradient(circle at top center, #ff4538, #c41c10);
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Protest Guerrilla", sans-serif; 
+    overflow: hidden; 
+}
+
+.splash-container {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+
+.logo-box {
+    width: 140px;
+    height: 140px;
+    background-color: #e83a2d; 
+    border-radius: 35px; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 
+        0 10px 25px rgba(0, 0, 0, 0.2),
+        inset 0 2px 5px rgba(255, 255, 255, 0.1); 
+}
+
+.logo-img {
+    width: 80%;
+    height: auto;
+    object-fit: contain;
+    
+     
+}
+
+.brand-name {
+    color: white;
+    font-size: 2rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    text-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    margin-top: 15px;
+}
+
+
+
+
+.fade-in-down, .fade-in-up {
+    opacity: 0;
+}
+
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+.visible-down {
+    animation: fadeInDown 0.8s ease-out forwards;
+}
+
+.visible-up {
+    animation: fadeInUp 0.8s ease-out forwards;
+    animation-delay: 0.3s; 
+}
